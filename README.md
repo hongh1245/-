@@ -315,9 +315,9 @@ TransferBed(AdmissionId, TargetBedId, OperatorId):
 9. 寫 AuditLog
 
 ## 測試
-Test Scope（測試範圍）
-<img width="447" height="697" alt="image" src="https://github.com/user-attachments/assets/5a915b5a-284a-454e-9287-17c1a9ab38e8" />
+Test Scope（測試範圍）  
+T<img width="447" height="697" alt="image" src="https://github.com/user-attachments/assets/5a915b5a-284a-454e-9287-17c1a9ab38e8" />
 
 
-方法：
-<img width="325" height="592" alt="image" src="https://github.com/user-attachments/assets/e8ba5e3f-5143-4f5f-9695-793e8b44acb9" />
+方法：  
+方<img width="325" height="592" alt="image" src="https://github.com/user-attachments/assets/e8ba5e3f-5143-4f5f-9695-793e8b44acb9" />
