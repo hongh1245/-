@@ -19,13 +19,6 @@
 系統日誌與審計追蹤
 
 
-## 🏥功能
-1.病房與床位資源管理
-2.醫囑與治療流程管理
-3.護理與臨床照護紀錄
-4.帳務與保險結算整合
-5.具備審計追蹤與安全性設計
-
 ## 系統架構
 <img width="1024" height="1536" alt="ChatGPT Image 2025年12月28日 下午10_42_41" src="https://github.com/user-attachments/assets/377c4f5c-abd5-4792-ab6d-835359d1b6b0" />
 
