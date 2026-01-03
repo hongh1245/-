@@ -177,7 +177,7 @@ Azure
 AWS
 
 
-## 二、模組一：身分驗證與授權（Auth / User Module）
+## 模組一：身分驗證與授權（Auth / User Module）
 2.1 相關類別與資料表
 
 User（Users）
@@ -200,7 +200,7 @@ public interface IAuthService {
 }
 1
 
-### 2.3 登入流程演算法
+### 登入流程演算法
 
 AuthController.Login 接收 LoginRequestDto（Username, Password）。
 
@@ -228,7 +228,7 @@ AuthController.Login 接收 LoginRequestDto（Username, Password）。
 
 授權在 API 層透過 ASP.NET Core [Authorize(Roles="Doctor,Nurse")] 或 Policy 實作。
 
-### 三、模組二：病人與住院管理（Patient & Admission Module）
+### 模組二：病人與住院管理（Patient & Admission Module）
 3.1 類別與資料表
 
 Patient（Patients）
